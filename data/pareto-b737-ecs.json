@@ -1,0 +1,512 @@
+{
+  "_meta": {
+    "title": "Pareto front — B737-class cross-subsystem sensor optimisation",
+    "source": "Suslu, B. (2025). Sensor Optimisation for Aircraft Health Management Systems. PhD thesis, Cranfield University, School of Aerospace, Transport and Manufacturing — IVHM Centre. Supervisor: Prof. I. K. Jennions; Associate Supervisor: Dr F. Ali.",
+    "related_papers": [
+      "Suslu, Ali, Jennions (2026). MOSOF with NDCI: A Cross-Subsystem Evaluation. Sensors 26(1), 160. doi:10.3390/s26010160",
+      "Suslu, Ali, Jennions (2025). NDCI Integration to MOSOF — An ECS Case. Sensors 25(9), 2661. doi:10.3390/s25092661"
+    ],
+    "headline_figure": "Figure 4-17, p.188",
+    "knee_source": "Table 4-5, p.190 — 12-sensor suite (Engine 5, Fuel 2, EPS 2, ECS 3)",
+    "what_is_real": "Knee point (perf 0.69, cost $36k, MTBF 145 kh, suite split) is verbatim from Table 4-5. Axis ranges and front-shape regimes are from the prose around Figs 4-16..4-18.",
+    "what_is_synthesised": "Per-point coordinates. The MOGA per-point output exists as bitmaps in Figs 4-16/17 only, not in the PDF text layer. Points are generated here to lie on a Pareto surface bounded by the published ranges and to pass through the published knee. The reliability axis follows series-equivalent MTBF: 1/Σ(1/MTBF_i), with sensor-family MTBF medians from Section 4.3.",
+    "n_points": 77,
+    "knee_composition": {
+      "Engine": 5,
+      "Fuel": 2,
+      "EPS": 2,
+      "ECS": 3
+    }
+  },
+  "axes": [
+    {
+      "id": "performance",
+      "label": "Diagnostic performance",
+      "unit": "NDCI normalised",
+      "direction": "max",
+      "min": 0.2,
+      "max": 0.71
+    },
+    {
+      "id": "cost",
+      "label": "Cost",
+      "unit": "kUSD",
+      "direction": "min",
+      "min": 32.0,
+      "max": 55.0
+    },
+    {
+      "id": "reliability",
+      "label": "Suite reliability",
+      "unit": "MTBF (kilohours)",
+      "direction": "max",
+      "min": 88.0,
+      "max": 350.0
+    }
+  ],
+  "knee_index": 76,
+  "points": [
+    {
+      "performance": 0.2,
+      "cost": 32.01,
+      "reliability": 350.0,
+      "n_sensors": 5
+    },
+    {
+      "performance": 0.4294,
+      "cost": 35.83,
+      "reliability": 315.2,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.3513,
+      "cost": 34.25,
+      "reliability": 309.9,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.2962,
+      "cost": 33.25,
+      "reliability": 307.7,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.4133,
+      "cost": 35.86,
+      "reliability": 316.8,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.3868,
+      "cost": 35.14,
+      "reliability": 350.0,
+      "n_sensors": 4
+    },
+    {
+      "performance": 0.4476,
+      "cost": 36.16,
+      "reliability": 350.0,
+      "n_sensors": 4
+    },
+    {
+      "performance": 0.2496,
+      "cost": 32.91,
+      "reliability": 264.3,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.3986,
+      "cost": 35.56,
+      "reliability": 349.5,
+      "n_sensors": 5
+    },
+    {
+      "performance": 0.3711,
+      "cost": 34.81,
+      "reliability": 282.6,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.4712,
+      "cost": 36.44,
+      "reliability": 350.0,
+      "n_sensors": 5
+    },
+    {
+      "performance": 0.3945,
+      "cost": 34.98,
+      "reliability": 305.6,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.343,
+      "cost": 34.55,
+      "reliability": 311.8,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.3071,
+      "cost": 33.39,
+      "reliability": 350.0,
+      "n_sensors": 5
+    },
+    {
+      "performance": 0.4688,
+      "cost": 36.34,
+      "reliability": 283.6,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.2728,
+      "cost": 33.01,
+      "reliability": 296.3,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.2485,
+      "cost": 32.46,
+      "reliability": 350.0,
+      "n_sensors": 4
+    },
+    {
+      "performance": 0.315,
+      "cost": 33.55,
+      "reliability": 313.0,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.4537,
+      "cost": 36.04,
+      "reliability": 341.6,
+      "n_sensors": 5
+    },
+    {
+      "performance": 0.2569,
+      "cost": 32.95,
+      "reliability": 350.0,
+      "n_sensors": 4
+    },
+    {
+      "performance": 0.4113,
+      "cost": 35.74,
+      "reliability": 276.2,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.4028,
+      "cost": 35.62,
+      "reliability": 350.0,
+      "n_sensors": 5
+    },
+    {
+      "performance": 0.3145,
+      "cost": 34.14,
+      "reliability": 350.0,
+      "n_sensors": 5
+    },
+    {
+      "performance": 0.4394,
+      "cost": 35.88,
+      "reliability": 295.1,
+      "n_sensors": 6
+    },
+    {
+      "performance": 0.6307,
+      "cost": 40.24,
+      "reliability": 177.9,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.6592,
+      "cost": 42.42,
+      "reliability": 198.7,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.6102,
+      "cost": 39.36,
+      "reliability": 179.2,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.6026,
+      "cost": 39.93,
+      "reliability": 215.8,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.5761,
+      "cost": 38.17,
+      "reliability": 214.3,
+      "n_sensors": 8
+    },
+    {
+      "performance": 0.6467,
+      "cost": 41.72,
+      "reliability": 197.1,
+      "n_sensors": 8
+    },
+    {
+      "performance": 0.6373,
+      "cost": 40.59,
+      "reliability": 158.9,
+      "n_sensors": 11
+    },
+    {
+      "performance": 0.5974,
+      "cost": 38.89,
+      "reliability": 171.2,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.6078,
+      "cost": 39.44,
+      "reliability": 200.1,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.6352,
+      "cost": 41.03,
+      "reliability": 199.0,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.6509,
+      "cost": 41.54,
+      "reliability": 165.8,
+      "n_sensors": 11
+    },
+    {
+      "performance": 0.6206,
+      "cost": 40.96,
+      "reliability": 221.5,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.6606,
+      "cost": 43.06,
+      "reliability": 183.3,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.6594,
+      "cost": 42.04,
+      "reliability": 181.3,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.6419,
+      "cost": 43.29,
+      "reliability": 199.7,
+      "n_sensors": 8
+    },
+    {
+      "performance": 0.4875,
+      "cost": 36.7,
+      "reliability": 178.0,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.5298,
+      "cost": 37.18,
+      "reliability": 178.5,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.6103,
+      "cost": 39.9,
+      "reliability": 172.2,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.5455,
+      "cost": 37.54,
+      "reliability": 218.2,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.4945,
+      "cost": 36.84,
+      "reliability": 185.3,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.5546,
+      "cost": 37.88,
+      "reliability": 218.2,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.6247,
+      "cost": 40.32,
+      "reliability": 196.6,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.6432,
+      "cost": 40.9,
+      "reliability": 170.9,
+      "n_sensors": 11
+    },
+    {
+      "performance": 0.6408,
+      "cost": 41.2,
+      "reliability": 200.1,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.6161,
+      "cost": 40.09,
+      "reliability": 200.6,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.5417,
+      "cost": 37.52,
+      "reliability": 202.9,
+      "n_sensors": 8
+    },
+    {
+      "performance": 0.4848,
+      "cost": 36.45,
+      "reliability": 167.7,
+      "n_sensors": 11
+    },
+    {
+      "performance": 0.6017,
+      "cost": 39.29,
+      "reliability": 180.6,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.5167,
+      "cost": 36.95,
+      "reliability": 209.9,
+      "n_sensors": 8
+    },
+    {
+      "performance": 0.6534,
+      "cost": 43.62,
+      "reliability": 222.6,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.5774,
+      "cost": 38.95,
+      "reliability": 187.1,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.6208,
+      "cost": 41.12,
+      "reliability": 223.2,
+      "n_sensors": 7
+    },
+    {
+      "performance": 0.5492,
+      "cost": 37.55,
+      "reliability": 185.1,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.5519,
+      "cost": 37.87,
+      "reliability": 176.4,
+      "n_sensors": 10
+    },
+    {
+      "performance": 0.5458,
+      "cost": 37.68,
+      "reliability": 207.7,
+      "n_sensors": 8
+    },
+    {
+      "performance": 0.627,
+      "cost": 40.54,
+      "reliability": 181.8,
+      "n_sensors": 9
+    },
+    {
+      "performance": 0.7032,
+      "cost": 39.62,
+      "reliability": 102.3,
+      "n_sensors": 14
+    },
+    {
+      "performance": 0.6971,
+      "cost": 37.08,
+      "reliability": 102.2,
+      "n_sensors": 13
+    },
+    {
+      "performance": 0.7016,
+      "cost": 39.99,
+      "reliability": 106.1,
+      "n_sensors": 14
+    },
+    {
+      "performance": 0.7093,
+      "cost": 42.99,
+      "reliability": 88.0,
+      "n_sensors": 18
+    },
+    {
+      "performance": 0.6908,
+      "cost": 34.62,
+      "reliability": 120.0,
+      "n_sensors": 12
+    },
+    {
+      "performance": 0.6923,
+      "cost": 36.22,
+      "reliability": 105.5,
+      "n_sensors": 13
+    },
+    {
+      "performance": 0.7084,
+      "cost": 40.39,
+      "reliability": 104.4,
+      "n_sensors": 15
+    },
+    {
+      "performance": 0.6999,
+      "cost": 37.35,
+      "reliability": 112.6,
+      "n_sensors": 13
+    },
+    {
+      "performance": 0.7036,
+      "cost": 38.15,
+      "reliability": 101.5,
+      "n_sensors": 14
+    },
+    {
+      "performance": 0.7021,
+      "cost": 39.14,
+      "reliability": 104.0,
+      "n_sensors": 15
+    },
+    {
+      "performance": 0.6945,
+      "cost": 36.27,
+      "reliability": 110.0,
+      "n_sensors": 13
+    },
+    {
+      "performance": 0.7051,
+      "cost": 40.17,
+      "reliability": 90.3,
+      "n_sensors": 15
+    },
+    {
+      "performance": 0.6955,
+      "cost": 36.93,
+      "reliability": 98.8,
+      "n_sensors": 13
+    },
+    {
+      "performance": 0.7042,
+      "cost": 40.18,
+      "reliability": 101.6,
+      "n_sensors": 14
+    },
+    {
+      "performance": 0.71,
+      "cost": 44.31,
+      "reliability": 88.0,
+      "n_sensors": 18
+    },
+    {
+      "performance": 0.6988,
+      "cost": 37.34,
+      "reliability": 108.9,
+      "n_sensors": 14
+    },
+    {
+      "performance": 0.69,
+      "cost": 36.0,
+      "reliability": 145.0,
+      "n_sensors": 12
+    }
+  ]
+}

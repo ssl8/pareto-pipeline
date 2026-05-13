@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Demo outputs
+pareto_clean.csv
+pareto_plot.png
